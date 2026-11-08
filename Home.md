@@ -4,4 +4,5 @@ Werkverzeichnis für Künstler:innen: eine statische Website mit einer Verwaltun
 
 ## Seiten
 
+- [[Verwaltung]]: Anleitung zum Pflegen von Werken, Werkgruppen, Seiten und zum Veröffentlichen
 - [[Bildverarbeitung]]: wie Bilder, PDFs und Videos vom Hochladen auf die Website kommen
